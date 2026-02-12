@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CÓDIGO COMPARTIDO</title>
+
+<style>
+
+section, .container, .gallery, #crucigrama-san-valentin {
+    background: rgba(255, 255, 255, 0.05); /* Muy transparente */
+    backdrop-filter: blur(4px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+body {
+    margin: 8px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #fcfcfc, #ff6200);
+    color: #0a2666;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #0a2666;
+}
+
+.frase-final {
+    color: #fcfcfc;
+    font-size: 1.1rem;
+}
+
+/* Título principal */
+.titulo {
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.amarillo { color: #ffd54f; }
+.rojo { color: #d62828; }
+.verde { color: #7ed957; }
+.azul { color: #0a2540; }
+
+
+.timeline {
+    position: relative;
+    max-width: 400px;
+    margin: auto;
+}
+
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background: #ff6b6b;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: 25px;
+}
+
+.event {
+    padding: 15px;
+    position: relative;
+    width: 50%;
+}
+
+.event.left { left: -0.3%; }
+.event.right { left: 56.3%; }
+
+.event::before {
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    right: -8px;
+    background: white;
+    border: 3px solid #ff6b6b;
+    top: 20px;
+    border-radius: 50%;
+}
+
+.event.right::before {
+    left: -8px;
+}
+
+.divisor {
+    width: 80%;
+    height: 2px;
+    background-color: #b11226;
+    margin: 30px auto;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+gap: 10px;
+max-width: 800px;
+margin: auto;
+}
+
+.gallery img {
+width: 100%;
+height: 150px;
+object-fit: cover;
+border: 3px solid #ff6b6b;
+border-radius: 10px;
+}
+
+#countdown {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #000000;
+}
+
+/* CSS Corregido para el Crucigrama */
+.crossword-grid {
+    display: grid;
+    /* Aquí solo van propiedades de CSS puro */
+    grid-template-columns: repeat(12, 32px); 
+    grid-template-rows: repeat(9, 32px);
+    gap: 4px;
+    justify-content: center;
+    margin: 30px auto;
+    background-color: #f8f9fa; /* Fondo ligero para que resalten los cuadros */
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.cell {
+    width: 32px;
+    height: 32px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 2px solid #ff6b6b; /* El rojo coral que elegiste */
+    border-radius: 4px;
+    outline: none;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+.cell:focus {
+    border-color: #d63384;
+    background-color: #fff0f3;
+}
+
+/* Estilo para las celdas vacías */
+.empty {
+    visibility: hidden;
+    border: none;
+}
+
+/* Estilos para la validación */
+.correct {
+    background-color: #d1e7dd !important;
+    border-color: #a3cfbb !important;
+    color: #0f5132 !important;
+}
+
+.incorrect {
+    background-color: #f8d7da !important;
+    border-color: #f5c2c7 !important;
+    color: #842029 !important;
+}
+
+</style>
+
+</head>
+<body>
+
+<section>
+<h1 class="titulo">
+    <span class="amarillo">C</span>
+    <span class="amarillo">Ó</span>
+    <span class="rojo">D</span>
+    <span class="rojo">I</span>
+    <span class="verde">G</span>
+    <span class="verde">O</span>
+    <span class="azul">   COMPARTIDO</span>
+</h1>
+<div style="height: 80px;"></div>
+<p><i>Una <strong>pequeña</strong> web, para una <strong>gran</strong> historia.<br>
+Con bugs, risas y mucho amor.</i>
+</p>
+
+<div style="height: 80px;"></div>
+
+<div class="divisor"></div>
+
+<div style="height: 80px;"></div>
+
+Creí que el amor se sentía como mariposas en el estómago o fuegos artificiales.<br>
+Pero estar contigo es relajante como una brisa de verano, cálido como una fogata en invierno, <br>
+bonito como el arcoíris después de la tormenta.<br>
+Y por eso te amo.<br><br>
+
+Esta es una historia que está llena de pequeños momentos:
+el café por las tardes, ver juntos el atardecer, <br>
+mirar películas en la noche y nuevos lugares conocer.<br><br>
+
+Estos momentos nos llevarán a cumplir metas grandes: una familia y vida juntos, un amor eterno.<br>
+Vamos a transformar momentos pequeños en una historia de cuento.<br>
+Y nos sentaremos rodeados por hijos y nietos en el jardín de una casa llena de recuerdos.<br><br>
+
+Espero que esta página sea uno de esos.<br>
+La hice como regalo para mostrarte de forma diferente lo que significas para mí.<br>
+Felices ocho meses amor y feliz San Valentín.
+
+<div style="height: 80px;"></div>
+
+<div class="divisor"></div>
+
+<div style="height: 80px;"></div>
+</section>
+<section>
+<h2>LÍNEA DEL TIEMPO</h2>
+<div class="timeline">
+<div class="event left">17 Mayo 2025 - Nos conocimos y tuvimos nuestra primer cita</div>
+<div class="event right">29 Mayo 2025 - Primer pelea, me regalaste guantes de niña</div>
+<div class="event left">7 Junio 2025 - Primer viaje juntos</div>
+<div class="event right">14 Junio 2025 - Me pediste ser tu novia en nuestro segundo viaje</div>
+<div class="event left">5 Octubre 2025 - Festejamos tu cumple con una tortita casera</div>
+<div class="event right">27 Octubre 2025 - Viajamos a Argentina en barco</div>
+<div class="event left">6 Diciembre 2025 - Vimos una orquesta y escuchamos ópera en vivo</div>
+<div class="event right">1 Enero 2026 - Después de las 00hrs nos vimos para iniciar el año juntos</div>
+<div class="event left">8 Febrero 2026 - Empecé a crear esta web</div>
+<div class="event right">14 Febrero 2026 - Nuestro primer San Valentín y aniversario de 8 meses</div>
+</div>
+
+<div style="height: 80px;"></div>
+
+<div class="divisor"></div>
+
+<div style="height: 80px;"></div>
+</section>
+<section>
+<h2>MAPA DE RECUERDOS</h2>
+<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1cf4yt-1Mjr8w4b-zz7g8FLZ3VtmlyGo&ehbc=2E312F&noprof=1" width="640" height="350"></iframe>
+
+<div style="height: 80px;"></div>
+
+<div class="divisor"></div>
+
+<div style="height: 80px;"></div>
+</section>
+<section>
+<h2>GALERÍA</h2>
+<div class="gallery">
+<img src="Foto1.jpg" loading="lazy">
+<img src="Foto10.jpg" loading="lazy">
+<img src="Foto2.jpg" loading="lazy">
+<img src="Foto3.jpg" loading="lazy">
+<img src="Foto4.jpg" loading="lazy">
+<img src="Foto5.jpg" loading="lazy">
+<img src="Foto6.jpg" loading="lazy">
+<img src="Foto7.jpg" loading="lazy">
+<img src="Foto8.jpg" loading="lazy">
+<img src="Foto9.jpg" loading="lazy">
+</div>
+
+<div style="height: 80px;"></div>
+
+<div class="divisor"></div>
+
+<div style="height: 80px;"></div>
+</section>
+<!-- SECCIÓN DEL CRUCIGRAMA -->
+<section id="crucigrama-san-valentin" style="padding: 40px 10px; text-align: center; font-family: 'Trebuchet MS', sans-serif; background: #84c8f5;">
+    <h2 style="color: #093469; margin-bottom: 30px;"> CRUCIGRAMA </h2>
+    
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+        
+        <!-- Tablero con Números -->
+        <div style="position: relative;">
+            <!-- Números de columnas arriba -->
+            <div style="display: grid; grid-template-columns: repeat(12, 32px); gap: 4px; margin-left: 32px; margin-bottom: 4px;">
+                <script>for(let i=1; i<=12; i++) document.write(`<span style="font-size:12px; color:#ff6b6b; font-weight:bold;">${i}</span>`)</script>
+            </div>
+            
+            <div style="display: flex;">
+                <!-- Números de filas al costado -->
+                <div style="display: grid; grid-template-rows: repeat(9, 32px); gap: 4px; margin-right: 8px;">
+                    <script>for(let i=1; i<=9; i++) document.write(`<span style="font-size:12px; color:#ff6b6b; font-weight:bold; line-height:32px;">${i}</span>`)</script>
+                </div>
+                <!-- El Grid -->
+                <div class="crossword-grid" id="grid"></div>
+            </div>
+        </div>
+
+        <!-- Sección de Pistas -->
+        <div style="text-align: left; background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); min-width: 250px;">
+            <h3 style="color: #093469; border-bottom: 2px solid #fec5bb; padding-bottom: 5px;">Pistas</h3>
+            
+            <div style="display: flex; gap: 20px;">
+                <div>
+                    <strong style="color: #093469;">↕️ Verticales</strong>
+                    <ul style="font-size: 14px; list-style: none; padding: 0;">
+                        <li><strong>C1:</strong> Color de las primeras flores que me diste</li>
+                        <li><strong>C4:</strong> Género de películas que más vimos</li>
+                        <li><strong>C7:</strong> Primer espacada de fin de semana</li>
+                        <li><strong>C10:</strong> Mes de aniversario</li>
+                          </ul>
+                </div>
+                <div>
+                    <strong style="color: #093469">↔️ Horizontales</strong>
+                    <ul style="font-size: 14px; list-style: none; padding: 0;">
+                        <li><strong>F2:</strong> Mes en que nos conocimos</li>
+                        <li><strong>F2:</strong> Primer bebida que compartimos</li>
+                        <li><strong>F3:</strong> Vehículo que tuvimos que pedalear</li>
+                        <li><strong>F6:</strong> Destino Internacional</li>
+                        <li><strong>F7:</strong> Animal alto que conocimos</li>
+                        <li><strong>F9:</strong> Lo que siento por vos</li>
+                        <li><strong>F9:</strong> Género del cantante en vivo que escuchamos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button onclick="verificarCrucigrama()" style="margin-top: 30px; background: #d63384; color: white; border: none; padding: 12px 30px; border-radius: 50px; cursor: pointer; font-size: 18px; font-weight: bold; box-shadow: 0 4px 15px rgba(214, 51, 132, 0.4);">
+        Validar Código ❤️
+    </button>
+</section>
+
+<!-- Librería de Fuegos Artificiales (CDN) -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<div style="height: 80px;"></div>
+
+<div class="divisor"></div>
+
+<div style="height: 80px;"></div>
+
+<section>
+<h2>PLAYLIST</h2>
+<!-- reemplaza el link dentro de src -->
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1rPW0Lit8ifuccj0w85sl2?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<div style="height: 80px;"></div>
+
+<div class="divisor"></div>
+
+<div style="height: 80px;"></div>
+
+<div id="countdown"></div>
+
+<div style="height: 80px;"></div>
+
+<p class="frase-final"><b>Para que sepas que te amo, en todos los lenguajes.</b></p>
+
+<canvas id="fireworks"></canvas>
+</section>
+<!-- LIGHTBOX (Para la galería) -->
+<div id="lightbox" style="display:none; position:fixed; z-index:1000; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); text-align:center; align-items:center; justify-content:center;">
+    <span onclick="closeLightbox()" style="position:absolute; top:20px; right:30px; color:white; font-size:40px; font-weight:bold; cursor:pointer; z-index:1001;">&times;</span>
+    <span onclick="changeImage(-1)" style="position:absolute; top:50%; left:20px; color:white; font-size:50px; cursor:pointer; user-select:none;"></span>
+    <img id="lightbox-img" style="max-width:90%; max-height:80%; border:3px solid white; border-radius:5px;">
+    <span onclick="changeImage(1)" style="position:absolute; top:50%; right:20px; color:white; font-size:50px; cursor:pointer; user-select:none;"></span>
+</div>
+
+<script>
+// --- 1. Lógica de la Galería ---
+let currentImgIndex = 0;
+const images = Array.from(document.querySelectorAll('.gallery img')).map(img => img.src);
+
+document.querySelectorAll('.gallery img').forEach((img, index) => {
+    img.style.cursor = "pointer";
+    img.onclick = () => {
+        currentImgIndex = index;
+        openLightbox(images[currentImgIndex]);
+    };
+});
+
+function openLightbox(src) {
+    const lb = document.getElementById('lightbox');
+    lb.style.display = 'flex';
+    document.getElementById('lightbox-img').src = src;
+}
+
+function closeLightbox() {
+    document.getElementById('lightbox').style.display = 'none';
+}
+
+function changeImage(step) {
+    currentImgIndex += step;
+    if (currentImgIndex >= images.length) currentImgIndex = 0;
+    if (currentImgIndex < 0) currentImgIndex = images.length - 1;
+    document.getElementById('lightbox-img').src = images[currentImgIndex];
+}
+
+window.addEventListener('keydown', (e) => {
+    if (document.getElementById('lightbox').style.display === 'flex') {
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowRight") changeImage(1);
+        if (e.key === "ArrowLeft") changeImage(-1);
+    }
+});
+// --- Lógica del Crucigrama (Coordenadas de 1 a 12) ---
+const puzzleData = [
+    // VERTICALES
+    // AMARILLO (Columna 1)
+    {r:1, c:1, a:'A'}, {r:2, c:1, a:'M'}, {r:3, c:1, a:'A'}, {r:4, c:1, a:'R'}, {r:5, c:1, a:'I'}, {r:6, c:1, a:'L'}, {r:7, c:1, a:'L'}, {r:8, c:1, a:'O'},
+    
+    // TERROR (Columna 4)
+    {r:4, c:4, a:'T'}, {r:5, c:4, a:'E'}, {r:6, c:4, a:'R'}, {r:7, c:4, a:'R'}, {r:8, c:4, a:'O'}, {r:9, c:4, a:'R'},
+
+    // MALDONADO (Columna 7 - Deja 5 espacios vacíos después de columna 1)
+    {r:1, c:7, a:'M'}, {r:2, c:7, a:'A'}, {r:3, c:7, a:'L'}, {r:4, c:7, a:'D'}, {r:5, c:7, a:'O'}, {r:6, c:7, a:'N'}, {r:7, c:7, a:'A'}, {r:8, c:7, a:'D'}, {r:9, c:7, a:'O'},
+
+    // JUNIO (Columna 10)
+    {r:4, c:10, a:'J'}, {r:5, c:10, a:'U'}, {r:6, c:10, a:'N'}, {r:7, c:10, a:'I'}, {r:8, c:10, a:'O'},
+
+    // HORIZONTALES
+    // MAYO (Fila 2 - Cruza con AMARILLO en la M)
+    {r:2, c:2, a:'A'}, {r:2, c:3, a:'Y'}, {r:2, c:4, a:'O'},
+
+    // CAFE (Fila 2 - Cruza con MALDONADO en la A)
+    {r:2, c:6, a:'C'}, {r:2, c:8, a:'F'}, {r:2, c:9, a:'E'},
+
+    // LANCHA (Fila 3 - Cruza con MALDONADO en la L)
+    {r:3, c:8, a:'A'}, {r:3, c:9, a:'N'}, {r:3, c:10, a:'C'}, {r:3, c:11, a:'H'}, {r:3, c:12, a:'A'},
+
+    // ARGENTINA (Fila 6 - Cruza con TERROR en la R, con MALDONADO en la N y con JUNIO en la N)
+    {r:6, c:3, a:'A'}, {r:6, c:5, a:'G'}, {r:6, c:6, a:'E'}, {r:6, c:8, a:'T'}, {r:6, c:9, a:'I'}, {r:6, c:11, a:'A'},
+
+    // JIRAFA (Fila 7 - Cruza con TERROR en la R y con MALDONADO en la A)
+    {r:7, c:2, a:'J'}, {r:7, c:3, a:'I'}, {r:7, c:5, a:'A'}, {r:7, c:6, a:'F'},
+
+    // AMOR (Fila 9 - Cruza con TERROR en la R)
+    {r:9, c:1, a:'A'}, {r:9, c:2, a:'M'}, {r:9, c:3, a:'O'},
+
+    // OPERA (Fila 9 - Cruza con MALDONADO en la O)
+    {r:9, c:8, a:'P'}, {r:9, c:9, a:'E'}, {r:9, c:10, a:'R'}, {r:9, c:11, a:'A'}
+];
+
+const grid = document.getElementById('grid');
+grid.style.gridTemplateColumns = "repeat(12, 35px)"; 
+
+// Recorremos las filas de 1 a 9 y las columnas de 1 a 12
+for (let r = 1; r <= 9; r++) {
+    for (let c = 1; c <= 12; c++) {
+        const cellInfo = puzzleData.find(d => d.r === r && d.c === c);
+        const input = document.createElement('input');
+        if (cellInfo) {
+            input.classList.add('cell');
+            input.dataset.answer = cellInfo.a;
+            input.maxLength = 1;
+            // Limpia el color cuando el usuario escribe algo nuevo
+            input.oninput = () => { 
+                input.style.backgroundColor = 'white'; 
+                input.style.color = '#495057';
+            };
+        } else {
+            input.classList.add('cell', 'empty');
+            input.disabled = true;
+        }
+        grid.appendChild(input);
+    }
+}
+
+function verificarCrucigrama() {
+    const inputs = document.querySelectorAll('.cell:not(.empty)');
+    let todasCorrectas = true;
+
+    inputs.forEach(input => {
+        const valor = input.value.toUpperCase();
+        if (valor === input.dataset.answer) {
+            input.style.backgroundColor = "#d1e7dd";
+            input.style.color = "#0f5132";
+        } else if (valor !== "") {
+            input.style.backgroundColor = "#f8d7da";
+            input.style.color = "#842029";
+            todasCorrectas = false;
+        } else {
+            todasCorrectas = false;
+        }
+    });
+
+    if (todasCorrectas) {
+        // --- EFECTO DE FUEGOS ARTIFICIALES ---
+        var duration = 5 * 1000;
+        var animationEnd = Date.now() + duration;
+        var defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+
+        function randomInRange(min, max) { return Math.random() * (max - min) + min; }
+
+        var interval = setInterval(function() {
+            var timeLeft = animationEnd - Date.now();
+            if (timeLeft <= 0) return clearInterval(interval);
+
+            var particleCount = 50 * (timeLeft / duration);
+            confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 } }));
+            confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 } }));
+        }, 250);
+
+        alert("¡Status: 200 OK! Eres el mejor programador de mi corazón ❤️");
+    } else {
+        alert("Error 404: Algo no compila bien. ¡Sigue intentando!");
+    }
+}
+
+// --- 3. Lógica del Contador ---
+const startDate = new Date("2025-06-14T00:00:00");
+function updateCountdown() {
+    const now = new Date();
+    const diff = now - startDate;
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor((diff/(1000*60*60))%24);
+    const minutes = Math.floor((diff/(1000*60))%60);
+    const seconds = Math.floor((diff/1000)%60);
+    const el = document.getElementById("countdown");
+    if(el) el.textContent = `${days} días ${hours}h ${minutes}m ${seconds}s juntos`;
+}
+setInterval(updateCountdown, 1000);
+updateCountdown();
+</script>
+
+</body>
+</html>
